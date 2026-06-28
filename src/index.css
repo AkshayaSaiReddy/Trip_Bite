@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faf7f2;
+  color: #2d2d2d;
+}
+
+/* Leaflet map fix — IMPORTANT, don't remove */
+.leaflet-container {
+  height: 400px;
+  width: 100%;
+  border-radius: 12px;
+  z-index: 0;
+}
