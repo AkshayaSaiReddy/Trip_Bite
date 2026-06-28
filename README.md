@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+Trip Bite — Food & Travel Discovery App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Trip Bite is a React-based web application that helps users explore local food and restaurants while planning their trips. Users can search for any city, discover popular dishes, view nearby restaurants on an interactive map, and save their favorite dishes to a personal bucket list.
 
-## Available Scripts
+🚀 Features
 
-In the project directory, you can run:
+* 🌍 Search any city to explore local cuisine
+* 🍽️ Discover top dishes with images and details
+* 📍 View nearby restaurants on an interactive map (Leaflet.js)
+* 💾 Save favorite dishes to a Food Bucket List (localStorage)
+* ⚡ Real-time data using REST APIs
 
-### `npm start`
+🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* React.js
+* JavaScript, HTML, CSS
+* REST APIs (TheMealDB API, OpenStreetMap Overpass API)
+* Leaflet.js (Map Integration)
+* localStorage
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🔗 APIs Used
 
-### `npm test`
+* TheMealDB API — for food and dish data
+* OpenStreetMap Overpass API — for restaurant location data
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+▶️ Getting Started
 
-### `npm run build`
+```bash
+git clone https://github.com/your-username/trip-bite.git
+cd trip-bite
+npm install
+npm start
+```
+📌 Use Case
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Trip Bite is designed for travelers who want to explore local food experiences in any city, combining travel planning with food discovery in a single interactive platform.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+✨ Highlights
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Real-world API integration
+* Interactive UI with maps
+* Practical and demo-ready project for interviews
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Built with ❤️ using React.js
